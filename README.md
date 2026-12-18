@@ -2,17 +2,17 @@
 
 ### Master's Student in Big Data | Aspiring Data Engineer, Data Analyst & Data Scientist
 
-I'm a Master's student specializing in Big Data, passionate about data engineering, data analysis, and artificial intelligence.
+I'm a Master's student specializing in Big Data & Cloud Computing, passionate about data engineering, and artificial intelligence.
 
 I enjoy building data pipelines, designing data architectures, processing large datasets, and transforming data into meaningful insights.
 
-🎯 **Currently seeking a Final Year Project (PFE) Internship** in Data Engineering, Data Analytics, or Data Science.
+🎯 **Currently seeking a Final Year Project (PFE) Internship** in Data Engineering, Data Science or DevOps.
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Master's student in Big Data.
+- 🎓 Master's student in Big Data & Cloud Computing.
 - 🔍 Interested in Big Data, Data Engineering, Data Analytics, and AI.
 - 🏗️ Experience working on ETL pipelines and data lakehouse architectures.
 - 📊 Interested in data visualization, statistical analysis, and machine learning.
