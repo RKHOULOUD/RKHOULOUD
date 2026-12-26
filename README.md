@@ -85,32 +85,6 @@ I enjoy building data pipelines, designing data architectures, processing large 
 
 ---
 
-## 🚀 Featured Projects
-
-### 1. University Data Platform – Data Lakehouse Architecture
-
-A collaborative Big Data platform designed to centralize multiple data sources using a Bronze/Silver/Gold Lakehouse architecture.
-
-**Technologies:** Python, Apache Spark, Apache Hudi, MinIO, Hive, Elasticsearch, Airflow, FastAPI, Streamlit, Docker Compose.
-
-🔗 [View Project](https://github.com/ghassouine19/university-data-platform)
-
-### 2. AtlasPerformance – Football Player Performance Analytics
-
-A web application for analyzing football player performance and comparing statistics through interactive dashboards.
-
-**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, Docker, Plotly.
-
-🔗 [View Project](https://github.com/badr-abba/atlas-performance)
-
-### 3. RetailETL – Collaborative ETL Pipeline
-
-Development of a modular ETL pipeline for CSV ingestion, data validation, cleaning, SQLite loading, and daily KPI reporting.
-
-**Focus:** Data quality, ETL automation, GitFlow, and collaborative development.
-
----
-
 ## 📜 Certifications & Learning
 
 - DataCamp – Associate Data Scientist in Python (In Progress)
@@ -119,14 +93,6 @@ Development of a modular ETL pipeline for CSV ingestion, data validation, cleani
 - Claude Academy – AI Fluency: Framework and Foundations
 - IEEE – AI Agent Certification
 - AIESEC – Leadership & Professional Development
-
----
-
-## 🌍 Languages
-
-- French – Fluent
-- English – Intermediate
-- Arabic – Native
 
 ---
 
